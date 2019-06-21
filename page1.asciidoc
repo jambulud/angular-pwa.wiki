@@ -11,7 +11,11 @@ refer to <<page1.asciidoc#bookmark-a, page1.asciidoc#bookmark-a>> for more info
 
 link:./page1[link:./page1]
 
-link:#page1.asciidoc[link:./page1.asciidoc]
+link:./page1.asciidoc[link:./page1.asciidoc]
+
+link:#page1.asciidoc[link:#page1.asciidoc]
+
+link:#page1[link:#page1]
 
 link:page1#Pipeline[link:page1#Pipeline]
 
