@@ -5,13 +5,13 @@ toc::[]
 
 == TESTING LINKS
 
-refer to <<page1#bookmark-a, page1#bookmark-a>> for more info
+refer to <<page1#bookmark-a, <<page1#bookmark-a>>>> for more info
 
-link:./page1.asciidoc[page1.asciidoc]
+link:./page1.asciidoc[link:./page1.asciidoc]
 
-link:page1#Pipeline[page1#Pipeline]
+link:page1#Pipeline[link:page1#Pipeline]
 
-link:page1.asciidoc#Pipeline[page1.asciidoc#Pipeline]
+link:page1.asciidoc#Pipeline[link:page1.asciidoc#Pipeline]
 
 The Angular client-side of My Thai Star is going to have some specific needs for the CI-CD Pipeline to perform mandatory operations.
 
