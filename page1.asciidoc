@@ -17,7 +17,7 @@ Links to page 2:
 
 link:./page2.asciidoc[link:./page2.asciidoc]
 
-link:page2#basic-project-structure[link:page2#Basic_Project_Structure]
+link:page2#basic-project-structure[link:page2#basic-project-structure]
 
 link:page2.asciidoc#basic-project-structure[link:page2.asciidoc#basic-project-structure]
 
