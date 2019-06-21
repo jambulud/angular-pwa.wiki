@@ -5,7 +5,7 @@ toc::[]
 
 == TESTING LINKS
 
-refer to <<page1#bookmark-a, <<page1#bookmark-a>>>> for more info
+refer to <<page1#bookmark-a, \<\<page1#bookmark-a\>\>>> for more info
 
 link:./page1.asciidoc[link:./page1.asciidoc]
 
