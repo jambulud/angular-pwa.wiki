@@ -106,7 +106,7 @@ post {
 }
 ----
 
-[[adjustments-id,Adjustments label]]
+[[adjustments-id]]
 == Adjustments
 
 The Angular project Pipeline needed some "extra" features to complete all planned processes. Those features resulted in some additions to the project.
