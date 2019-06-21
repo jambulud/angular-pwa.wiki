@@ -17,6 +17,10 @@ Xref page 1:
 
 xref:bookmark-a[xref:bookmark-a]
 
+Anchor to page 1:
+
+anchor:adjustments-id[anchor:adjustments-id]
+
 Links to page 2:
 
 link:./page2.asciidoc[link:./page2.asciidoc]
@@ -102,6 +106,7 @@ post {
 }
 ----
 
+[[adjustments-id,Adjustments label]]
 == Adjustments
 
 The Angular project Pipeline needed some "extra" features to complete all planned processes. Those features resulted in some additions to the project.
