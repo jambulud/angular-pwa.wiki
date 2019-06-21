@@ -11,7 +11,7 @@ link:./page1.asciidoc[test link with asciidoc]
 
 link:page1#Pipeline[test link ]
 
-link:page1.asciidoc#appcomponent[test sublink in minus with asciidoc]
+link:page1.asciidoc#Pipeline[test sublink in minus with asciidoc]
 
 The Angular client-side of My Thai Star is going to have some specific needs for the CI-CD Pipeline to perform mandatory operations.
 
