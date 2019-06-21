@@ -19,7 +19,7 @@ xref:bookmark-a[xref:bookmark-a]
 
 Anchor to page 1:
 
-anchor:adjustments-id[anchor:adjustments-id]
+Click on <<adjustments-id, adjustments-id>> to go to Adjustments
 
 Links to page 2:
 
