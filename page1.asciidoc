@@ -13,6 +13,14 @@ link:page1#Pipeline[link:page1#Pipeline]
 
 link:page1.asciidoc#Pipeline[link:page1.asciidoc#Pipeline]
 
+Links to page 2:
+
+link:./page2.asciidoc[link:./page2.asciidoc]
+
+link:page2#Basic_Project_Structure[link:page2#Basic_Project_Structure]
+
+link:page2.asciidoc#Basic_Project_Structure[link:page2.asciidoc#Basic_Project_Structure]
+
 The Angular client-side of My Thai Star is going to have some specific needs for the CI-CD Pipeline to perform mandatory operations.
 
 [[bookmark-a]]
