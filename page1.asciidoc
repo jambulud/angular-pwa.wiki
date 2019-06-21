@@ -13,6 +13,10 @@ link:page1#Pipeline[link:page1#Pipeline]
 
 link:page1.asciidoc#Pipeline[link:page1.asciidoc#Pipeline]
 
+Xref page 1:
+
+xref:bookmark-a[xref:bookmark-a]
+
 Links to page 2:
 
 link:./page2.asciidoc[link:./page2.asciidoc]
