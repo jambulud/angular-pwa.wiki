@@ -1,4 +1,5 @@
 :toc: macro
+
 toc::[]
 
 = Angular design
