@@ -35,6 +35,13 @@ link:page2.asciidoc#basic-project-structure[link:page2.asciidoc#basic-project-st
 
 The Angular client-side of My Thai Star is going to have some specific needs for the CI-CD Pipeline to perform mandatory operations.
 
+[width="15%"]
+|=======
+|1 |2 |A
+|3 |4 |B
+|5 |6 |C
+|=======
+
 [[bookmark-a]]
 == Pipeline
 
