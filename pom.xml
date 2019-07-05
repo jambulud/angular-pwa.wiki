@@ -14,7 +14,7 @@
   </parent>
 
   <properties>
-    <docgen.wiki.page>mater-angular-pwa</docgen.wiki.page>
+    <docgen.wiki.page>master-angular-pwa</docgen.wiki.page>
   </properties>
 
 </project>
